@@ -1,0 +1,15 @@
+
+node_modules/
+
+id_db/
+data/
+
+
+*.log
+
+cookies.json
+
+.DS_Store
+Thumbs.db
+
+# package-lock.json

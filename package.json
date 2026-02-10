@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "docx": "^9.5.1",
+    "level": "^10.0.0",
+    "puppeteer": "^24.37.2"
+  },
+  "type": "module"
+}
